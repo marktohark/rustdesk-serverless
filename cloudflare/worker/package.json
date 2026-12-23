@@ -1,0 +1,1 @@
+{"name":"rustdesk-cf-worker","private":true,"type":"module","scripts":{"test":"vitest run","deploy":"wrangler deploy"},"devDependencies":{"@cloudflare/vitest-pool-workers":"^0.8.0","vitest":"~3.2.0","wrangler":"^4.0.0"}}

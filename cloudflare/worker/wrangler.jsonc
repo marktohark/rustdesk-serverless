@@ -1,0 +1,9 @@
+{
+  "name": "rustdesk-serverless",
+  "main": "src/index.js",
+  "compatibility_date": "2025-01-01",
+  "workers_dev": true,
+  "durable_objects": {"bindings": [{"name":"BOOTSTRAP_STATE","class_name":"BootstrapState"}, {"name":"SIGNAL","class_name":"Signal"}]},
+  "migrations": [{"tag":"v1","new_sqlite_classes":["BootstrapState"]}, {"tag":"v2","new_sqlite_classes":["Signal"]}],
+  "vars": {"TURN_MONTHLY_BUDGET_BYTES":"950000000000", "TURN_CREDENTIAL_TTL":"3600"}
+}
